@@ -193,7 +193,7 @@ export class UnixSocketWriter extends BaseEventWriter {
             console.error("[UnixSocketWriter] Unix socket writer failed to read directory:", err);
         }
 
-        ProcessLifecycle.eventEmitter.on("stopped", async () => await this.close());
+        ProcessLifecycle.eventEmitter.once("stopped", async () => await this.close());
         this.isInitializing = false;
     }
 

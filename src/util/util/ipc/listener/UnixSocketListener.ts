@@ -111,7 +111,7 @@ export class UnixSocketListener extends BaseEventListener {
             console.log(`[UnixSocketListener] Listening on ${this.socketPath}`);
         });
 
-        ProcessLifecycle.eventEmitter.on("stopped", async () => await this.close());
+        ProcessLifecycle.eventEmitter.once("stopped", async () => await this.close());
         this.isInitialized = true;
     }
 

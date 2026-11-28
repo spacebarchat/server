@@ -47,7 +47,7 @@ const monitoringLoop = setInterval(() => {
     }
 }, 1000);
 
-ProcessLifecycle.eventEmitter.on("stopping", () => clearTimeout(monitoringLoop));
+ProcessLifecycle.eventEmitter.once("stopping", () => clearTimeout(monitoringLoop));
 
 router.get(
     "/",

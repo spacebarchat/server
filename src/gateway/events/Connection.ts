@@ -78,7 +78,7 @@ export async function Connection(this: WS.Server, rawSocket: WS, request: Incomi
     };
 
     if (ProcessLifecycle.state == "stopping" || ProcessLifecycle.state == "stopped") return await onShutdown();
-    ProcessLifecycle.eventEmitter.on("stopping", onShutdown);
+    ProcessLifecycle.eventEmitter.once("stopping", onShutdown);
 
     const forwardedFor = Config.get().security.forwardedFor;
     const ipAddress = forwardedFor ? (request.headers[forwardedFor.toLowerCase()] as string) : request.socket.remoteAddress;

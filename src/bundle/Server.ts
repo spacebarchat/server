@@ -47,7 +47,7 @@ const webrtc = new WebrtcServer({
     production,
 });
 
-ProcessLifecycle.eventEmitter.on("stopping", async () => {
+ProcessLifecycle.eventEmitter.once("stopping", async () => {
     await gateway.stop();
     await cdn.stop();
     await api.stop();

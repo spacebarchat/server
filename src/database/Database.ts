@@ -201,7 +201,7 @@ export async function initDatabase(): Promise<DataSource> {
         }
     }
 
-    ProcessLifecycle.eventEmitter.on("stopped", async () => await closeDatabase());
+    ProcessLifecycle.eventEmitter.once("stopped", async () => await closeDatabase());
 
     console.log(`[Database] ${green("Connected")}`);
     return dbConnection;

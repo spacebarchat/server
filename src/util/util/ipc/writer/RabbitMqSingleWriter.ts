@@ -48,7 +48,7 @@ export class RabbitMqSingleWriter extends BaseEventWriter {
         }
         this.channel = await this.connection.createChannel();
 
-        ProcessLifecycle.eventEmitter.on("stopped", async () => await this.close());
+        ProcessLifecycle.eventEmitter.once("stopped", async () => await this.close());
         this.connection.on("error", (err) => {
             console.error("[RabbitMQSingleWriter] Connection error:", err);
         });

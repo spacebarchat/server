@@ -16,7 +16,7 @@ export class BcryptWorkerPool {
             console.log("[BcryptWorkerPool] Started worker", i, "of", count, "in", sw.elapsed().toString());
         }
 
-        ProcessLifecycle.eventEmitter.on("stopped", async () => {
+        ProcessLifecycle.eventEmitter.once("stopped", async () => {
             for (const woKey of this._workers) {
                 await woKey.terminate();
                 console.log("[BcryptWorkerPool] Terminated worker", this._workers.indexOf(woKey), "of", this._workers.length);

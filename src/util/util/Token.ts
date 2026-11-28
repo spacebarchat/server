@@ -243,7 +243,7 @@ export class JwtKeypairManager {
 
             // set up interval to check if key was accidentally deleted
             this.#filesystemCheckInterval = setInterval(async () => this.runDeletionCheck(), 60_000);
-            ProcessLifecycle.eventEmitter.on("stopped", async () => {
+            ProcessLifecycle.eventEmitter.once("stopped", async () => {
                 clearInterval(this.#filesystemCheckInterval);
                 await this.runDeletionCheck();
             });

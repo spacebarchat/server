@@ -67,7 +67,7 @@ export class RabbitMqSingleListener extends BaseEventListener {
         }
         this.channel = await this.connection.createChannel();
 
-        ProcessLifecycle.eventEmitter.on("stopped", async () => await this.close());
+        ProcessLifecycle.eventEmitter.once("stopped", async () => await this.close());
 
         this.connection.on("error", (err) => {
             console.error("[RabbitMQSingleListener] Connection error:", err);
