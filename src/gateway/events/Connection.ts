@@ -53,7 +53,7 @@ export async function Connection(this: WS.Server, rawSocket: WS, request: Incomi
 
     openConnections.push(socket);
     openConnectionCount.set(openConnections.length);
-    socket.rawSocket.on("close", () => {
+    socket.rawSocket.once("close", () => {
         const index = openConnections.indexOf(socket);
         if (index !== -1) openConnections.splice(index, 1);
         openConnectionCount.set(openConnections.length);
@@ -107,7 +107,7 @@ export async function Connection(this: WS.Server, rawSocket: WS, request: Incomi
     socket.session_id = "TEMP_" + genSessionId(); //Set the session of the WebSocket object
 
     try {
-        socket.rawSocket.on("close", (code, reason) => Close(socket, code, reason));
+        socket.rawSocket.once("close", (code, reason) => Close(socket, code, reason));
         socket.rawSocket.on("message", (data, isBinary) => Message(socket, data as Buffer));
         socket.rawSocket.on("error", (err) => console.error(`[Gateway/${socket.user_id ?? socket.ipAddress}]`, err));
 

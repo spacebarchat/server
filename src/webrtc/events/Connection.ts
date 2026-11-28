@@ -30,7 +30,7 @@ import { onMessage } from "./Message";
 export async function Connection(this: WS.Server, rawSocket: WS, request: IncomingMessage) {
     const socket = new WebRtcWebSocket(rawSocket);
     try {
-        socket.rawSocket.on("close", (code, reason) => onClose(socket, code, reason));
+        socket.rawSocket.once("close", (code, reason) => onClose(socket, code, reason));
         socket.rawSocket.on("message", (data, isBinary) => onMessage(socket, data as Buffer));
         console.log("[WebRTC] new connection", request.url);
 

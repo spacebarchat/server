@@ -84,7 +84,7 @@ export async function onIdentify(this: WebRtcWebSocket, data: VoicePayload) {
         return this.rawSocket.close(CLOSECODES.WebRTC_crashed);
     }
 
-    this.rawSocket.on("close", () => {
+    this.rawSocket.once("close", () => {
         // ice-lite media server relies on this to know when the peer went away
         mediaServer.onClientClose(this.webRtcClient!);
     });
