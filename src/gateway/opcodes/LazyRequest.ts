@@ -23,7 +23,6 @@ import { WebSocket, Payload, handlePresenceUpdate, OPCODES, Send, handleOffloade
 import { getInvalidSchemaValues, IdentifySchema, LazyRequestSchema, validateSchema } from "@spacebar/schemas";
 import { getPermission, listenEvent, Presence, Permissions, getMostRelevantSession, Config } from "@spacebar/util";
 import { check } from "./instanceOf";
-import { start } from "node:repl";
 
 // TODO: only show roles/members that have access to this channel
 // TODO: config: to list all members (even those who are offline) sorted by role, or just those who are online
