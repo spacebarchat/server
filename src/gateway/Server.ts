@@ -28,7 +28,7 @@ import { ProcessLifecycle, SystemdLifecycle } from "../util/util/ProcessLifecycl
 import { Monitoring } from "../util/monitoring/Monitoring";
 import { Connection } from "./events/Connection";
 import { cleanupOnStartup } from "./util";
-import { Authentication, BodyParser, CORS, ErrorHandler } from "@spacebar/api";
+import { Authentication, BodyParser, CORS, ErrorHandler } from "@spacebar/api/middlewares";
 
 export class GatewayServer extends Server {
     public ws: ws.Server;
