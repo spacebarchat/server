@@ -70,9 +70,8 @@ export async function Send(socket: WebSocket, data: Payload) {
 
     return new Promise((res, rej) => {
         if (socket.rawSocket.readyState !== 1) {
-            // return rej("socket not open");
             socket.rawSocket.close();
-            return;
+            rej("socket not open");
         }
 
         socket.rawSocket.send(buffer, (err) => {
