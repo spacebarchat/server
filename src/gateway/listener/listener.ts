@@ -98,6 +98,7 @@ export async function setupListener(this: WebSocket) {
             },
         }),
     ]);
+    if (this.closedAt) return;
 
     const guilds = members.map((x) => x.guild);
     const dm_channels = recipients.map((x) => x.channel);
