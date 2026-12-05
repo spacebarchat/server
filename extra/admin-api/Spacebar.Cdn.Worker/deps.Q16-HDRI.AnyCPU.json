@@ -6,12 +6,12 @@
   },
   {
     "pname": "Magick.NET-Q16-HDRI-AnyCPU",
-    "version": "15.0.0",
-    "hash": "sha256-UhXtzHyZEXHR+6OinMPakvZOW94oZ/pxUDu1einU9p8="
+    "version": "15.1.1",
+    "hash": "sha256-AEHQgcnSHs43etBtrFVCIAT+6pLhsrIXKuHedOENVhU="
   },
   {
     "pname": "Magick.NET.Core",
-    "version": "15.0.0",
-    "hash": "sha256-mTbU6j7RmRpmcgVujfR7dbQ8AK+ohL/3jhNs0hQXmLM="
+    "version": "15.1.1",
+    "hash": "sha256-6t3oKj+oDffle9GR68BtV9JFYWzNtOnQnhEE8dtNuTE="
   }
 ]

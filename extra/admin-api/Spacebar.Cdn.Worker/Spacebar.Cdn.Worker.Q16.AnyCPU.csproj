@@ -10,7 +10,7 @@
 
     <ItemGroup>
         <PackageReference Include="ArcaneLibs" Version="1.0.1-preview.20261003-234411" />
-        <PackageReference Include="Magick.NET-Q16-AnyCPU" Version="15.0.0" />
+        <PackageReference Include="Magick.NET-Q16-AnyCPU" Version="15.1.1" />
     </ItemGroup>
 
     <ItemGroup>

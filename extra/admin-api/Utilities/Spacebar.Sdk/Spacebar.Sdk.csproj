@@ -19,6 +19,6 @@
 
     <ItemGroup>
       <PackageReference Include="ArcaneLibs" Version="1.0.1-preview.20261003-234411" />
-      <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.14" />
+      <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.15" />
     </ItemGroup>
 </Project>

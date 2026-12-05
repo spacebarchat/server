@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <UserSecretsId>dotnet-Spacebar.GatewayConnectionSpammer-aa619741-62f3-4d32-8689-c20c415e5bfa</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.15" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\Interop\Spacebar.Interop.Authentication\Spacebar.Interop.Authentication.csproj" />
+      <ProjectReference Include="..\Spacebar.Sdk\Spacebar.Sdk.csproj" />
+    </ItemGroup>
+</Project>

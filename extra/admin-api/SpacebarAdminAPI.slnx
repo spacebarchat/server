@@ -38,6 +38,7 @@
         <Project Path="Utilities/Spacebar.Cdn.Migration/Spacebar.Cdn.Migration.csproj" />
         <Project Path="Utilities/Spacebar.CleanSettingsRows/Spacebar.CleanSettingsRows.csproj" />
         <Project Path="Utilities/Spacebar.Client/Spacebar.Client.csproj" />
+        <Project Path="Utilities/Spacebar.GatewayConnectionSpammer/Spacebar.GatewayConnectionSpammer.csproj" />
         <Project Path="Utilities/Spacebar.Sdk/Spacebar.Sdk.csproj" />
     </Folder>
     <Project Path="Spacebar.AdminApi/Spacebar.AdminApi.csproj" />

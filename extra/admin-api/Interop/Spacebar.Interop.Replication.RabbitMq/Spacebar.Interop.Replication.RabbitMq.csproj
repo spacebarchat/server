@@ -13,8 +13,8 @@
 
     <ItemGroup>
       <PackageReference Include="ArcaneLibs" Version="1.0.1-preview.20261003-234411" />
-      <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.14" />
-      <PackageReference Include="RabbitMQ.Client" Version="7.2.2" />
+      <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.15" />
+      <PackageReference Include="RabbitMQ.Client" Version="7.3.0" />
     </ItemGroup>
 
 </Project>

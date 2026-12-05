@@ -9,8 +9,8 @@
     <ItemGroup>
         <PackageReference Include="ArcaneLibs" Version="1.0.1-preview.20261003-234411" />
         <!-- i dont think native performance here is worth it? -->
-        <PackageReference Include="Magick.NET-Q16-HDRI-AnyCPU" Version="15.0.0" />
-        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.14" />
+        <PackageReference Include="Magick.NET-Q16-HDRI-AnyCPU" Version="15.1.1" />
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
     </ItemGroup>
 
     <ItemGroup>

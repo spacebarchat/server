@@ -6,12 +6,12 @@
   },
   {
     "pname": "Magick.NET-Q16-HDRI-OpenMP-arm64",
-    "version": "15.0.0",
-    "hash": "sha256-z8uOlXXVte8/gyPf9pKWJZafTrsXtntA6nUbAykLc+U="
+    "version": "15.1.1",
+    "hash": "sha256-OsrMAguJ+E7ZyItJIL8u9I6MZsyquEf3GG34mGoqvsI="
   },
   {
     "pname": "Magick.NET.Core",
-    "version": "15.0.0",
-    "hash": "sha256-mTbU6j7RmRpmcgVujfR7dbQ8AK+ohL/3jhNs0hQXmLM="
+    "version": "15.1.1",
+    "hash": "sha256-6t3oKj+oDffle9GR68BtV9JFYWzNtOnQnhEE8dtNuTE="
   }
 ]
