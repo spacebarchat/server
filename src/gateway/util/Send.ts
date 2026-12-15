@@ -19,6 +19,7 @@
 import { Payload, WebSocket } from "@spacebar/gateway";
 import fs from "node:fs/promises";
 import path from "node:path";
+import { WebSocket as ws } from "ws";
 
 import { JSONReplacer } from "@spacebar/util";
 import * as erlpack from "harmony-erlpack";
@@ -37,7 +38,14 @@ const recurseJsonReplace = (json: any) => {
     return json;
 };
 
+// Note: this method silently drops messages when the socket is closed
+// This is by design and may be changed in the future...
 export async function Send(socket: WebSocket, data: Payload) {
+    if (socket.rawSocket.readyState !== ws.OPEN) {
+        socket.rawSocket.close();
+        return;
+    }
+
     if (process.env.WS_VERBOSE) console.log(`[Websocket] Outgoing message: ${JSON.stringify(data)}`);
 
     if (process.env.WS_DUMP) {
@@ -69,9 +77,9 @@ export async function Send(socket: WebSocket, data: Payload) {
     }
 
     return new Promise((res, rej) => {
-        if (socket.rawSocket.readyState !== 1) {
+        if (socket.rawSocket.readyState !== ws.OPEN) {
             socket.rawSocket.close();
-            rej("socket not open");
+            return;
         }
 
         socket.rawSocket.send(buffer, (err) => {
